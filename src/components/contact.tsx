@@ -1,7 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
-import { useEffect } from 'react';
+import { useActionState, useFormStatus } from 'react-dom';
+import { useEffect, useActionState as useFormState } from 'react';
 import Image from 'next/image';
 import { handleContactSubmit } from '@/app/actions';
 import { useToast } from '@/hooks/use-toast';
