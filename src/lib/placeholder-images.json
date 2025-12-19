@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-groceries",
+      "description": "A vibrant banner of fresh groceries like vegetables and rice bags.",
+      "imageUrl": "https://images.unsplash.com/photo-1714224247661-ee250f55a842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmcmVzaCUyMGdyb2Nlcmllc3xlbnwwfHx8fDE3NjYxNTc1NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh groceries"
+    },
+    {
+      "id": "about-delivery",
+      "description": "An image depicting a grocery delivery person or a friendly local shop.",
+      "imageUrl": "https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncm9jZXJ5JTIwZGVsaXZlcnl8ZW58MHx8fHwxNzY2MTU3NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grocery delivery"
+    },
+    {
+      "id": "map-hyderabad",
+      "description": "A placeholder image for a Google Map showing a local delivery area in Hyderabad.",
+      "imageUrl": "https://images.unsplash.com/photo-1741545979534-02f59c742730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXAlMjBoeWRlcmFiYWR8ZW58MHx8fHwxNzY2MTU3NTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map hyderabad"
+    },
+    {
+      "id": "rice-product",
+      "description": "A placeholder for a bag of rice.",
+      "imageUrl": "https://images.unsplash.com/photo-1530496216518-a53d24e99c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyaWNlJTIwYmFnfGVufDB8fHx8MTc2NjA4NDA5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rice bag"
+    },
+    {
+      "id": "atta-product",
+      "description": "A placeholder for a bag of atta (wheat flour).",
+      "imageUrl": "https://images.unsplash.com/photo-1761798355863-9b77d9002648?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmbG91ciUyMGJhZ3xlbnwwfHx8fDE3NjYxNTc1NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flour bag"
+    },
+    {
+      "id": "dal-product",
+      "description": "A placeholder for a packet of dals (lentils).",
+      "imageUrl": "https://images.unsplash.com/photo-1612257416648-ee7a6c533b4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVudGlsc3xlbnwwfHx8fDE3NjYxMzI1NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lentils"
+    },
+    {
+      "id": "oil-product",
+      "description": "A placeholder for a bottle of cooking oil.",
+      "imageUrl": "https://images.unsplash.com/photo-1654245201134-49f7e8115817?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb29raW5nJTIwb2lsfGVufDB8fHx8MTc2NjE0MzE2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking oil"
+    },
+    {
+      "id": "spices-product",
+      "description": "A placeholder for various spices.",
+      "imageUrl": "https://images.unsplash.com/photo-1592457711340-2412dc07b733?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGljZXN8ZW58MHx8fHwxNzY2MTI0NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spices"
+    },
+    {
+      "id": "snacks-product",
+      "description": "A placeholder for a packet of snacks.",
+      "imageUrl": "https://images.unsplash.com/photo-1753876292651-03a273a1e99e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYWNrYWdlZCUyMHNuYWNrc3xlbnwwfHx8fDE3NjYxNTc1NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "packaged snacks"
+    },
+    {
+      "id": "daily-needs-product",
+      "description": "A placeholder for daily essential products like soap or toothpaste.",
+      "imageUrl": "https://images.unsplash.com/photo-1603990103103-baf3ada7af1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0b2lsZXRyaWVzfGVufDB8fHx8MTc2NjE1NzU3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "toiletries"
+    }
+  ]
 }
